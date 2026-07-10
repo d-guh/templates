@@ -1,0 +1,25 @@
+# TEMPLATE .gitattributes
+# Global Line Endings
+* text=auto
+# ^ Instructs git to perform detection heuristics for all paths
+# Additionally, add "eol=lf" or "eol=crlf" if you wish to force a specific line ending for detected text files.
+# i.e. cross-platform projects where line endings matter, legacy Windows projects, etc.
+
+# Specific Text Formats
+#*.rs    text eol=lf
+#*.toml  text eol=lf
+#*.env   text eol=lf
+#*.md    text eol=lf
+
+# Build/Binaries
+*.out   binary
+*.exe   binary
+*.dll   binary
+*.pdb   binary
+*.so    binary
+*.a     binary
+
+# Other Non-Text Formats
+*.jpg -text
+*.png -text
+*.pdf binary
