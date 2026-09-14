@@ -6,6 +6,8 @@
 # i.e. cross-platform projects where line endings matter, legacy Windows projects, etc.
 
 # Specific Text Formats
+*.ps1   text eol=crlf
+*.sh    text eol=lf
 #*.rs    text eol=lf
 #*.toml  text eol=lf
 #*.env   text eol=lf
@@ -13,11 +15,19 @@
 
 # Build/Binaries
 *.out   binary
+*.bin   binary
+*.elf   binary
 *.exe   binary
 *.dll   binary
 *.pdb   binary
 *.so    binary
 *.a     binary
+
+# Archives
+*.zip   binary
+*.tar   binary
+*.gz    binary
+*.7z    binary
 
 # Other Non-Text Formats
 *.jpg -text
