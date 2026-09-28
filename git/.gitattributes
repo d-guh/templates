@@ -5,6 +5,10 @@
 # Additionally, add "eol=lf" or "eol=crlf" if you wish to force a specific line ending for detected text files.
 # i.e. cross-platform projects where line endings matter, legacy Windows projects, etc.
 
+# Local Line Endings
+linux/**   eol=lf
+windows/** eol=crlf
+
 # Specific Text Formats
 *.ps1   text eol=crlf
 *.sh    text eol=lf
