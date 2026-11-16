@@ -1,7 +1,3 @@
 # NOT A TEMPLATE
 
 * text=auto
-
-*.jpg -text
-*.png -text
-*.pdf binary

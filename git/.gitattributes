@@ -33,6 +33,8 @@
 *.tar    binary
 *.tar.gz binary
 *.7z     binary
+*.iso    binary
+*.img    binary
 
 # Images/Docs
 *.jpg  binary
