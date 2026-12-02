@@ -32,6 +32,7 @@
 *.zip    binary
 *.tar    binary
 *.tar.gz binary
+*.gz     binary
 *.7z     binary
 *.iso    binary
 *.img    binary
